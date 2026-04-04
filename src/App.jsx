@@ -1,7 +1,7 @@
 import React from 'react'
 import Navbar from './Navbar'
 import data from '../src/data.json'
-// import { useState } from 'react'
+
 
 import Card from './Card';
 
