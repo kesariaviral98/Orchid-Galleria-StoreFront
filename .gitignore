@@ -7,10 +7,22 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
+# Dependencies and build output
 node_modules
 dist
 dist-ssr
 *.local
+coverage
+.vite
+
+# Env files
+.env
+.env.*
+!.env.example
+
+# Local tooling
+.codex
+*.tsbuildinfo
 
 # Editor directories and files
 .vscode/*

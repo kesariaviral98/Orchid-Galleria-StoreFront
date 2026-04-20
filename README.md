@@ -1,16 +1,79 @@
-# React + Vite
+# Orchid Galleria Storefront
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A small React + Vite storefront demo that renders mall inventory cards from local JSON data. Each product variant has its own countdown timer, and expired variants become unavailable in the UI.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Product grid generated from `src/data.json`
+- Variant-level countdown timers
+- Search by product name, brand, store, tag, or keyword
+- Category filter with live inventory counts
+- Responsive card layout built with Tailwind CSS
 
-## React Compiler
+## Tech Stack
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- React 19
+- Vite 7
+- Tailwind CSS 4
+- ESLint 9
 
-## Expanding the ESLint configuration
+## Getting Started
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+### Prerequisites
+
+- Node.js 20+
+- npm 10+
+
+### Install
+
+```bash
+npm install
+```
+
+### Run locally
+
+```bash
+npm run dev
+```
+
+Open the local Vite URL shown in the terminal.
+
+## Scripts
+
+```bash
+npm run dev
+npm run build
+npm run preview
+npm run lint
+```
+
+## Project Structure
+
+```text
+src/
+  App.jsx         App shell and filtering logic
+  Navbar.jsx      Search and category controls
+  Card.jsx        Product card UI
+  Variants.jsx    Variant pricing and countdown state
+  data.json       Mock inventory dataset
+  index.css       Global styling
+```
+
+## Notes
+
+- Timers start on client render and reset on refresh.
+- Product data is currently mocked from a local JSON file.
+- Images are loaded from `picsum.photos` placeholders.
+
+## GitHub Setup
+
+After creating a repository on GitHub, you can connect and push this project with:
+
+```bash
+git init
+git add .
+git commit -m "Initial commit"
+git branch -M main
+git remote add origin <your-repo-url>
+git push -u origin main
+```
